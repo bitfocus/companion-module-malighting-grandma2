@@ -1,6 +1,6 @@
 {
 	"name": "malighting-grandma2",
-	"version": "2.3.0",
+	"version": "2.3.1",
 	"type": "module",
 	"main": "grandma2.js",
 	"scripts": {
